@@ -1,0 +1,12 @@
+Cynbit Website Quality Audit - Console & Network Log
+Run Timestamp: 2026-12-23T15:43:34.385897+00:00
+Browser: chrome 159.0.8154.112
+Total Console Events (warnings/errors/pageerrors): 0
+Total Failed/HTTP>=400 Requests: 5
+Total Blocked Mutating Requests (Safety Guard): 0
+----------------------------------------------------------------------
+[NET] (services) GET net::ERR_ABORTED https://cynbit.in/_next/image?url=https%3A%2F%2Fwww.transparenttextures.com%2Fpatterns%2Fcubes.png&w=640&q=75
+[NET] (services) GET net::ERR_ABORTED https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D41&w=640&q=75
+[NET] (services) GET net::ERR_ABORTED https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D42&w=640&q=75
+[NET] (services) GET net::ERR_ABORTED https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D43&w=640&q=75
+[NET] (services) GET net::ERR_ABORTED https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D44&w=640&q=75

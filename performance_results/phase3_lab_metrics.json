@@ -1,0 +1,57 @@
+{
+  "note": "Laboratory single-run Playwright metrics (Chrome headless, 1440x900). Not field CrUX/Core Web Vitals.",
+  "run_timestamp": "2026-12-23T15:41:13.952243+00:00",
+  "chrome_version": "159.0.8154.112",
+  "metrics": {
+    "home": {
+      "ttfb_ms": 1846,
+      "fcp_ms": 4984,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 4222,
+      "load_event_ms": 10278,
+      "resource_count": 46,
+      "total_transfer_kb": 370
+    },
+    "services": {
+      "ttfb_ms": 276,
+      "fcp_ms": 1976,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 1614,
+      "load_event_ms": 4443,
+      "resource_count": 49,
+      "total_transfer_kb": 369
+    },
+    "careers": {
+      "ttfb_ms": 1448,
+      "fcp_ms": 3192,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 3280,
+      "load_event_ms": 6496,
+      "resource_count": 44,
+      "total_transfer_kb": 373
+    },
+    "bitelevate": {
+      "ttfb_ms": 606,
+      "fcp_ms": 2556,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 1267,
+      "load_event_ms": 2992,
+      "resource_count": 25,
+      "total_transfer_kb": 324
+    },
+    "contact": {
+      "ttfb_ms": 265,
+      "fcp_ms": 2920,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 2479,
+      "load_event_ms": 4056,
+      "resource_count": 33,
+      "total_transfer_kb": 302
+    }
+  }
+}

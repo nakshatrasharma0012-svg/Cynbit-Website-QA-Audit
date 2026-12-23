@@ -1,0 +1,401 @@
+{
+  "run_timestamp": "2026-12-23T15:41:13.952243+00:00",
+  "chrome_version": "159.0.8154.112",
+  "accessibility_keyboard": {
+    "tab_stops": [
+      {
+        "tag": "a",
+        "text": "",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "button",
+        "text": "COMPANY expand_more",
+        "outlineStyle": "auto",
+        "outlineWidth": "2px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "button",
+        "text": "EXPERTISE expand_more",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "button",
+        "text": "BITELEVATE expand_more",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "a",
+        "text": "BLOG",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "a",
+        "text": "CONTACT",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "button",
+        "text": "JOIN US",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": true,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "a",
+        "text": "autonomous AI agents",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "a",
+        "text": "Start discovery arrow_forward",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": false,
+        "hasVisibleFocus": true
+      },
+      {
+        "tag": "button",
+        "text": "Start discovery arrow_forward",
+        "outlineStyle": "auto",
+        "outlineWidth": "1px",
+        "boxShadow": true,
+        "hasVisibleFocus": true
+      }
+    ],
+    "shift_tab_moved": false,
+    "dropdown_enter_opens": false,
+    "dropdown_escape_closes": true,
+    "home_a11y_detail": {
+      "unnamedLinks": [
+        {
+          "href": "/story",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/team",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/careers",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/impact",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/services",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/products",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/case-studies",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/bitelevate",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/bitelevate/paths",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        },
+        {
+          "href": "/diaries",
+          "html": "<span class=\"material-symbols-outlined text-primary/60 group-hover/link:text-primary group"
+        }
+      ],
+      "lowContrast": [
+        {
+          "tag": "h2",
+          "text": "BitElevate.",
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(247,250,250)",
+          "ratio": 1.05,
+          "threshold": 3
+        },
+        {
+          "tag": "a",
+          "text": "EXPLORE PROGRAM",
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(247,250,250)",
+          "ratio": 1.05,
+          "threshold": 4.5
+        },
+        {
+          "tag": "h3",
+          "text": "Practical specialization tracks",
+          "fg": "rgb(255, 255, 255)",
+          "bg": "rgb(247,250,250)",
+          "ratio": 1.05,
+          "threshold": 3
+        }
+      ],
+      "skippedHeadings": [
+        {
+          "from": 2,
+          "to": 4,
+          "text": "Production Codebases"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "text": "Discovery & audit"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "text": "Marketing Addict"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "text": "EXPLORE"
+        }
+      ]
+    }
+  },
+  "lab_performance": {
+    "home": {
+      "ttfb_ms": 1846,
+      "fcp_ms": 4984,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 4222,
+      "load_event_ms": 10278,
+      "resource_count": 46,
+      "total_transfer_kb": 370
+    },
+    "services": {
+      "ttfb_ms": 276,
+      "fcp_ms": 1976,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 1614,
+      "load_event_ms": 4443,
+      "resource_count": 49,
+      "total_transfer_kb": 369
+    },
+    "careers": {
+      "ttfb_ms": 1448,
+      "fcp_ms": 3192,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 3280,
+      "load_event_ms": 6496,
+      "resource_count": 44,
+      "total_transfer_kb": 373
+    },
+    "bitelevate": {
+      "ttfb_ms": 606,
+      "fcp_ms": 2556,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 1267,
+      "load_event_ms": 2992,
+      "resource_count": 25,
+      "total_transfer_kb": 324
+    },
+    "contact": {
+      "ttfb_ms": 265,
+      "fcp_ms": 2920,
+      "lcp_ms": null,
+      "cls": 0,
+      "dom_content_loaded_ms": 2479,
+      "load_event_ms": 4056,
+      "resource_count": 33,
+      "total_transfer_kb": 302
+    }
+  },
+  "passive_security": {
+    "http_to_https_final_url": "https://cynbit.in/",
+    "http_redirected_to_https": true,
+    "security_headers": {
+      "strict-transport-security": null,
+      "content-security-policy": null,
+      "x-content-type-options": null,
+      "x-frame-options": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "server": "nginx/1.24.0 (Ubuntu)",
+      "x-powered-by": "Next.js"
+    },
+    "mixed_content_and_legal_links": {
+      "mixed_content_http_assets": [],
+      "has_privacy_link": true,
+      "privacy_href": "https://cynbit.in/privacy",
+      "has_terms_link": true,
+      "terms_href": "https://cynbit.in/terms"
+    },
+    "contact_form_attributes": {
+      "method": "get (js-handled)",
+      "action": "(none / client-side handler)",
+      "action_is_http": false,
+      "has_autocomplete_attrs": false
+    }
+  },
+  "edge_smoke_test": {
+    "available": true,
+    "browser": "Microsoft Edge",
+    "version": "159.0.4402.78",
+    "viewport": "1440x900",
+    "pages": {
+      "home": {
+        "status": 200,
+        "console_errors": [],
+        "title": "Cynbit Technologies | AI Automation & Software Solutions Jaipur | Cynbit Technologies",
+        "h1_count": 1,
+        "overflow": false,
+        "nested_mains": 0,
+        "anchors_with_buttons": 5,
+        "form_valid_empty": null
+      },
+      "services": {
+        "status": 200,
+        "console_errors": [
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+        ],
+        "title": "AI Automation & Software Development Services | Cynbit Technologies",
+        "h1_count": 1,
+        "overflow": false,
+        "nested_mains": 0,
+        "anchors_with_buttons": 0,
+        "form_valid_empty": null
+      },
+      "careers": {
+        "status": 200,
+        "console_errors": [
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector",
+          "Failed to load resource: net::ERR_BLOCKED_BY_CLIENT.Inspector"
+        ],
+        "title": "Careers | Cynbit Technologies | Cynbit Technologies",
+        "h1_count": 1,
+        "overflow": false,
+        "nested_mains": 0,
+        "anchors_with_buttons": 22,
+        "form_valid_empty": null
+      },
+      "bitelevate": {
+        "status": 200,
+        "console_errors": [],
+        "title": "BitElevate: Remote Internships & Real-World Projects | Cynbit Technologies",
+        "h1_count": 1,
+        "overflow": false,
+        "nested_mains": 1,
+        "anchors_with_buttons": 1,
+        "form_valid_empty": false
+      },
+      "contact": {
+        "status": 200,
+        "console_errors": [],
+        "title": "Contact Us | Cynbit Technologies - AI & Software Solutions | Cynbit Technologies",
+        "h1_count": 1,
+        "overflow": false,
+        "nested_mains": 1,
+        "anchors_with_buttons": 4,
+        "form_valid_empty": false
+      }
+    }
+  },
+  "blocked_mutating_requests": [
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040484361&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=17&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938469~120213116~120385422~124411063~125040403~125040411&sid=1798040485&sct=1&seg=0&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6512"
+    },
+    {
+      "method": "POST",
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-LK6CQWCWX0&cid=1387605695.1798040485&gtm=45je6cg1v9195047755za208zd9195047755xf1&rcb=17&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938465~115938469~120213116~120385422~124411063~125040403~125040411"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040484361&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=17&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938469~120213116~120385422~124411063~125040403~125040411&sid=1798040485&sct=1&seg=0&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6512&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040497040&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACQC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~119404696~120213116~120385422~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=10753"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040497040&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACQC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938465~115938468~119404696~120213116~120385422~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=10753&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/measurement/conversion?random=1798040506497&cv=11&tid=G-LK6CQWCWX0&fst=1798040506497&fmt=8&en=ads_conversion_Request_quote_1&gtm=45je6cg1v9195047755za200zd9195047755xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~119860442~120213116~120385423~123322201~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fcynbit.in%2Fservices&gacid=1387605695.1798040485&ibt=1&hn=www.googleadservices.com&frm=0&tiba=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&npa=0&pscdl=noapi&auid=1402059499.1798040507&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&rcb=4"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040506302&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAACQC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938468~119860442~120213116~120385423~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=2752"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za200zd9195047755xf1&_p=1798040506302&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAACQC&_prs=ok&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=2&tag_exp=115938466~115938468~119860442~120213116~120385423~123322201~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=ads_conversion_Request_quote_1&_c=1&_et=4&tfd=2753"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040506302&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAACQC&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938468~119860442~120213116~120385423~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=2752&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za200zd9195047755xf1&_p=1798040506302&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAACQC&_prs=ok&cid=1387605695.1798040485&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=4&sr=1440x900&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.112%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.112&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=2&tag_exp=115938466~115938468~119860442~120213116~120385423~123322201~125040403~125040411&sid=1798040485&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=ads_conversion_Request_quote_1&_c=1&_et=4&tfd=2753&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040552562&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411063~124896446~125040403~125040411&sid=1798040553&sct=1&seg=0&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7269"
+    },
+    {
+      "method": "POST",
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-LK6CQWCWX0&cid=176439875.1798040554&gtm=45je6cg1v9195047755za208zd9195047755xf1&rcb=0&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938466~115938469~120213116~120385423~124411063~124896446~125040403~125040411"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040552562&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411063~124896446~125040403~125040411&sid=1798040553&sct=1&seg=0&dl=https%3A%2F%2Fcynbit.in%2F&dt=Cynbit%20Technologies%20%7C%20AI%20Automation%20%26%20Software%20Solutions%20Jaipur%20%7C%20Cynbit%20Technologies&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7269&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/measurement/conversion?random=1798040559169&cv=11&tid=G-LK6CQWCWX0&fst=1798040559169&fmt=8&en=ads_conversion_Request_quote_1&gtm=45je6cg1v9195047755za200zd9195047755xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938466~115938468~119317811~120213116~120385423~123322201~124411062~124896446~125040403~125040411&u_w=1440&u_h=900&url=https%3A%2F%2Fcynbit.in%2Fservices&gacid=176439875.1798040554&ibt=1&hn=www.googleadservices.com&frm=0&tiba=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&npa=0&pscdl=noapi&auid=1154822983.1798040559&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uamb=0&uam=&uap=Windows&uapv=10.0.0&uaw=0&rcb=11"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040558751&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAACQC&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~124411062~124896446~125040403~125040411&sid=1798040553&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=4198"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za200zd9195047755xf1&_p=1798040558751&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAACQC&_prs=ok&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=2&tag_exp=115616985~115938466~115938468~119317811~120213116~120385423~123322201~124411062~124896446~125040403~125040411&sid=1798040553&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=ads_conversion_Request_quote_1&_c=1&_et=3&tfd=4205"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za208zd9195047755xf1&_p=1798040558751&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AgAAACQC&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~124411062~124896446~125040403~125040411&sid=1798040553&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=page_view&_ee=1&tfd=4198&gaf=1"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/g/collect?v=2&tid=G-LK6CQWCWX0&gtm=45je6cg1v9195047755za200zd9195047755xf1&_p=1798040558751&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAgAACQC&_prs=ok&cid=176439875.1798040554&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Microsoft%2520Edge%3B159.0.4402.78%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.113&uam=&uamb=0&uap=Windows&uapv=10.0.0&uaw=0&ul=en-gb&_s=2&tag_exp=115616985~115938466~115938468~119317811~120213116~120385423~123322201~124411062~124896446~125040403~125040411&sid=1798040553&sct=1&seg=1&dl=https%3A%2F%2Fcynbit.in%2Fservices&dt=AI%20Automation%20%26%20Software%20Development%20Services%20%7C%20Cynbit%20Technologies&en=ads_conversion_Request_quote_1&_c=1&_et=3&tfd=4205&gaf=1"
+    }
+  ]
+}

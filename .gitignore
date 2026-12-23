@@ -1,0 +1,20 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & secrets
+.env
+*.local
+
+# Temporary / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Verbose transient console dumps (keep final sanitized evidence)
+reports/phase3_output.txt
+reports/phase3_tail_output.txt

@@ -1,0 +1,16 @@
+viewport_group,page,url,status,ttfb_ms,dom_interactive_ms,dom_content_loaded_ms,load_event_ms,transfer_size_bytes,resource_count
+desktop_pages,home,https://cynbit.in/,200,529,4506,4507,8135,16120,62
+desktop_pages,services,https://cynbit.in/services,200,296,2176,2177,3684,12354,60
+desktop_pages,careers,https://cynbit.in/careers,200,1503,2863,2863,6272,29173,75
+desktop_pages,bitelevate,https://cynbit.in/bitelevate,200,521,1876,1877,4381,27103,75
+desktop_pages,contact,https://cynbit.in/contact,200,277,1255,1256,2252,11959,54
+mobile_pages,home,https://cynbit.in/,200,596,2557,2558,5979,16120,43
+mobile_pages,services,https://cynbit.in/services,200,293,1808,1809,2574,12354,42
+mobile_pages,careers,https://cynbit.in/careers,200,736,1501,1502,2384,29173,40
+mobile_pages,bitelevate,https://cynbit.in/bitelevate,200,551,1761,1762,2543,27103,41
+mobile_pages,contact,https://cynbit.in/contact,200,280,1226,1227,2069,11959,39
+secondary_pages,products,https://cynbit.in/products,200,539,2270,2271,2431,14925,44
+secondary_pages,blog,https://cynbit.in/blog,200,1626,2814,2814,3412,20583,51
+secondary_pages,about,https://cynbit.in/story,200,269,1250,1251,1978,11513,43
+secondary_pages,privacy,https://cynbit.in/privacy,200,368,1431,1431,2067,9928,45
+secondary_pages,terms,https://cynbit.in/terms,200,259,1062,1063,2210,9869,45

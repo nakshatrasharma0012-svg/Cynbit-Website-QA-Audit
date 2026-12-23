@@ -1,0 +1,44 @@
+{
+  "run_timestamp": "2026-12-23T15:43:34.385897+00:00",
+  "browser_channel": "chrome",
+  "browser_version": "159.0.8154.112",
+  "console_events": [],
+  "failed_requests": [
+    {
+      "page": "services",
+      "url": "https://cynbit.in/_next/image?url=https%3A%2F%2Fwww.transparenttextures.com%2Fpatterns%2Fcubes.png&w=640&q=75",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "page": "services",
+      "url": "https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D41&w=640&q=75",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "page": "services",
+      "url": "https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D42&w=640&q=75",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "page": "services",
+      "url": "https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D43&w=640&q=75",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "page": "services",
+      "url": "https://cynbit.in/_next/image?url=https%3A%2F%2Fi.pravatar.cc%2F150%3Fu%3D44&w=640&q=75",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "blocked_mutating_requests": []
+}
